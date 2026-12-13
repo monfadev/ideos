@@ -1,0 +1,23 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"lib": ["esnext"],
+		"types": ["bun"],
+		"resolveJsonModule": true,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"strict": true,
+		"noImplicitAny": true,
+		"strictNullChecks": true,
+		"noImplicitThis": true,
+		"noUnusedLocals": true,
+		"noImplicitOverride": true,
+		"allowUnreachableCode": false,
+		"skipLibCheck": true,
+		"noEmit": true
+	},
+	"include": ["src/**/*", "scripts/**/*", "harness/**/*"],
+	"exclude": ["node_modules"]
+}

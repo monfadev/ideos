@@ -1,0 +1,22 @@
+{
+	"name": "ideos-skeleton",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Headless behavior journeys that drive a native app's real view models through a reset / ls / do CLI",
+	"scripts": {
+		"build": "bun scripts/build.ts",
+		"test": "bun run build && bun test",
+		"test:android": "BEHAVIOR_PLATFORM=android bun run test",
+		"test:ios": "BEHAVIOR_PLATFORM=ios bun run test",
+		"test:reference": "BEHAVIOR_PLATFORM=reference bun test",
+		"cli": "bun scripts/cli.ts",
+		"typecheck": "tsc --noEmit",
+		"pretty": "prettier . --write"
+	},
+	"devDependencies": {
+		"@trivago/prettier-plugin-sort-imports": "^5.2.2",
+		"@types/bun": "^1.4.4",
+		"prettier": "3.5.3",
+		"typescript": "^7.0.2"
+	}
+}
